@@ -1,0 +1,39 @@
+{
+  "name": "cowork-ia",
+  "version": "1.0.0",
+  "description": "Cowork IA desktop application",
+  "main": "main.cjs",
+  "type": "module",
+  "scripts": {
+    "dev": "cross-env NODE_ENV=development concurrently \"vite\" \"electron .\"",
+    "start": "npm run dev",
+    "build": "vite build",
+    "build:electron": "vite build --outDir dist-electron && electron-builder build --config electron-builder.json"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/icons-material": "^5.10.16",
+    "@mui/material": "^5.10.16",
+    "@mui/system": "^5.10.16",
+    "dotenv": "^16.0.3",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.0",
+    "autoprefixer": "^10.4.27",
+    "concurrently": "^7.3.0",
+    "cross-env": "^10.1.0",
+    "electron": "^27.0.0",
+    "electron-builder": "^23.6.0",
+    "postcss": "^8.4.16",
+    "postcss-import": "^15.0.0",
+    "postcss-loader": "^4.3.0",
+    "tailwindcss": "^3.0.24",
+    "vite": "^4.1.0"
+  }
+}

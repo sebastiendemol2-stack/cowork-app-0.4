@@ -1,0 +1,11 @@
+{
+  "appId": "com.yourcompany.coworkia",
+  "productName": "Cowork IA",
+  "files": ["dist-electron/**/*"],
+  "directories": {
+    "output": "dist"
+  },
+  "win": {
+    "target": "nsis"
+  }
+}

@@ -1,0 +1,19 @@
+/* Importation des couches de base de Tailwind CSS */
+@import "tailwindcss";
+
+/* Configuration globale de base pour l'application bureau (Thème sombre) */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #1a1a1a; /* Fond sombre typique de Windows */
+  color: #f3f4f6;            /* Texte clair pour le contraste */
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  overflow: hidden;          /* Empêche le défilement global de la fenêtre */
+}
+
+/* Le conteneur principal prend toute la hauteur de la fenêtre */
+#root {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
